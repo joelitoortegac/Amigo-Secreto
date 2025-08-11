@@ -72,4 +72,4 @@ Temas personalizados: Añadir la opción de cambiar el tema de la aplicación (c
 
 
 👏 Créditos
-Desarrollado por: Moisés Ortega
+Desarrollado por: Ismael Ortega
